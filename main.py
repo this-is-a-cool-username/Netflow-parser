@@ -30,6 +30,7 @@ print(high_potential_exfil[["startDate","endDate","srcIP","dstIP","srcPort","dst
 print(f"Total flows above 99.9th percentile: {num_flows} of {total_flows}") 
 print(f"{num_flows} flows flagged as high likelihood of data exfiltration")
 
+#destination ports
 print()
 print("Destination ports for HIGH potential of data extraction")
 port_summary = (
@@ -41,6 +42,7 @@ port_summary = (
 )
 print(port_summary)
 
+#associated IP addressess
 ip_exfil = (
     high_potential_exfil
     .groupby("dstIP")
